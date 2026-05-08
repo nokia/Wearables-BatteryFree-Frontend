@@ -35,7 +35,31 @@ The project was developed using Kicad v6, and the project files can be found [he
 
 The schematic file can also be found [here](hardware/schematic/output.pdf) in pdf file format. Key datasheets of the components used are located [here](hardware/datasheets/). The datasheets for other compoenents can be found by looking up the part number from the schematic. 
 
+### Citing this work
 
+The results from this work are published in a research article in Sensys 2026. 
+
+Vivian Dsouza, Przemysław Pawełczak, Alessandro Montanari, and Ashok
+Samraj Thangarajan. 2026. Cheetah: A New Paradigm for Battery-free Wear-
+able Devices. In ACM/IEEE International Conference on Embedded Artificial
+Intelligence and Sensing Systems (SenSys ’26), May 11–14, 2026, Saint Malo,
+France. ACM, New York, NY, USA, 13 pages. https://doi.org/10.1145/3774906.3802775
+
+### Copyright
+
+<img src="images/by-nc-nd.png" alt="Demo" width="20%">
+
+This work is licensed under a Creative Commons Attribution-NonCommercial-
+NoDerivatives 4.0 International License.
+
+© 2026 Copyright held by the owner/author(s).
+
+<img src="images/nokia-bell-labs.png" alt="Demo" width="30%">
+
+<img src="images/tu-delft.png" alt="Demo" width="30%">
+
+ACM ISBN 979-8-4007-2309-4/26/05
+https://doi.org/10.1145/3774906.3802775
 
 
 
