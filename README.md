@@ -1,3 +1,44 @@
 ### About Project 
 
 This project includes the hardware and software design of a battery-free wearable device with fast-charging capability, developed by Nokia Bell Labs.
+
+
+### Rationale
+
+Despite decades of research on battery-free systems, their adoption in everyday electronics remains limited. Interactive Internet of Things devices such as wearables, personal trackers, and health monitors are increasingly widespread, yet almost all depend on batteries that are environmentally harmful, slow to charge, and have limited lifespans. Existing battery-free devices have seen use only in niche applications with minimal user interaction, primarily due to slow energy harvesting, frequent power interruptions, and restricted sensing capabilities under tight energy constraints. To address these limitations, we present Cheetah, a battery-free architecture that charges rapidly and reliably from ubiquitous wireless chargers, reduces power consumption, and enhances usability.
+
+![Demo image](images/cheetah_teaser.JPG)
+
+### Features
+
+- Fast charge battery-free devices using capacitors in seconds. 
+- Switch between NFC and Qi seamlessly. 
+- Low power sampling circuitry. 
+- Improved power management for sensors. 
+
+### Hardware 
+
+#### Overview
+
+![Labelled hardware](images/cheetah_labelled.png)
+
+A - ST25DV NFC Tag, B - BQ51013C Qi power receiver, C - MAX40200
+ideal diode, D - SIP32432DR3 power switch, E - AM1805 RTC, F - ISL9122A buck-boost converter, G - STM32U031 MCU, H - debug port, I -
+MAXM86161 Photoplethysmography (PPG) sensor, J - LSM6DSOX IMU, (Back) K - pushbutton, L - primary capacitor connector, M - secondary
+capacitor connector, N - display connector, O - Qi antenna connector, P - NFC antenna connector. 
+
+#### Design files
+
+The project was developed using Kicad v6, and the project files can be found [here](hardware/kicad/). The project can be opened using the free and open source software Kicad to view and edit the schematic and layout files. 
+
+![Kicad screenshot](images/kicad.png)
+
+The schematic file can also be found [here](hardware/schematic/output.pdf) in pdf file format. Key datasheets of the components used are located [here](hardware/datasheets/). The datasheets for other compoenents can be found by looking up the part number from the schematic. 
+
+
+
+
+
+
+
+
