@@ -1,0 +1,21 @@
+# STM32CubeIDE
+Debug/
+Release/
+build/
+
+# Compiled objects
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE metadata
+.metadata/
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
