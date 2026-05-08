@@ -35,6 +35,10 @@ The project was developed using Kicad v6, and the project files can be found [he
 
 The schematic file can also be found [here](hardware/schematic/output.pdf) in pdf file format. Key datasheets of the components used are located [here](hardware/datasheets/). The datasheets for other compoenents can be found by looking up the part number from the schematic. 
 
+### Software 
+
+The firmware can be found [here](software/) along with instructions on how to build and flash the code in the readme file [here](software/README.md).
+
 ### Citing this work
 
 The results from this work are published in a research article in Sensys 2026. 
